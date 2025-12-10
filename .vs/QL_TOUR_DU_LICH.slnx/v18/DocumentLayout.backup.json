@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Program Files\\VS\\Source\\repos\\QL_TOUR_DU_LICH\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA27CE36-C812-4EF2-9A49-ACF158C25DAE}|QL_TOUR_DU_LICH.DTO\\QL_TOUR_DU_LICH.DTO.csproj|e:\\program files\\vs\\source\\repos\\ql_tour_du_lich\\ql_tour_du_lich.dto\\tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA27CE36-C812-4EF2-9A49-ACF158C25DAE}|QL_TOUR_DU_LICH.DTO\\QL_TOUR_DU_LICH.DTO.csproj|solutionrelative:ql_tour_du_lich.dto\\tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E88E713E-E07E-452B-B7D4-F5687C6FDE4A}|QL_TOUR_DU_LICH.DAL\\QL_TOUR_DU_LICH.DAL.csproj|e:\\program files\\vs\\source\\repos\\ql_tour_du_lich\\ql_tour_du_lich.dal\\tourdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E88E713E-E07E-452B-B7D4-F5687C6FDE4A}|QL_TOUR_DU_LICH.DAL\\QL_TOUR_DU_LICH.DAL.csproj|solutionrelative:ql_tour_du_lich.dal\\tourdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589C866C-5A69-48E0-94FA-E19B1C92F80D}|QL_TOUR_DU_LICH.BLL\\QL_TOUR_DU_LICH.BLL.csproj|e:\\program files\\vs\\source\\repos\\ql_tour_du_lich\\ql_tour_du_lich.bll\\tourbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{589C866C-5A69-48E0-94FA-E19B1C92F80D}|QL_TOUR_DU_LICH.BLL\\QL_TOUR_DU_LICH.BLL.csproj|solutionrelative:ql_tour_du_lich.bll\\tourbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA36730-DB7E-48BD-AB8C-FBABA19A8B14}|QL_TOUR_DU_LICH.PL\\QL_TOUR_DU_LICH.PL.csproj|e:\\program files\\vs\\source\\repos\\ql_tour_du_lich\\ql_tour_du_lich.pl\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1BA36730-DB7E-48BD-AB8C-FBABA19A8B14}|QL_TOUR_DU_LICH.PL\\QL_TOUR_DU_LICH.PL.csproj|solutionrelative:ql_tour_du_lich.pl\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TourBLL.cs",
+              "DocumentMoniker": "E:\\Program Files\\VS\\Source\\repos\\QL_TOUR_DU_LICH\\QL_TOUR_DU_LICH.BLL\\TourBLL.cs",
+              "RelativeDocumentMoniker": "QL_TOUR_DU_LICH.BLL\\TourBLL.cs",
+              "ToolTip": "E:\\Program Files\\VS\\Source\\repos\\QL_TOUR_DU_LICH\\QL_TOUR_DU_LICH.BLL\\TourBLL.cs*",
+              "RelativeToolTip": "QL_TOUR_DU_LICH.BLL\\TourBLL.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T16:00:13.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TourDAL.cs",
+              "DocumentMoniker": "E:\\Program Files\\VS\\Source\\repos\\QL_TOUR_DU_LICH\\QL_TOUR_DU_LICH.DAL\\TourDAL.cs",
+              "RelativeDocumentMoniker": "QL_TOUR_DU_LICH.DAL\\TourDAL.cs",
+              "ToolTip": "E:\\Program Files\\VS\\Source\\repos\\QL_TOUR_DU_LICH\\QL_TOUR_DU_LICH.DAL\\TourDAL.cs*",
+              "RelativeToolTip": "QL_TOUR_DU_LICH.DAL\\TourDAL.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:59:57.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tour.cs",
+              "DocumentMoniker": "E:\\Program Files\\VS\\Source\\repos\\QL_TOUR_DU_LICH\\QL_TOUR_DU_LICH.DTO\\Tour.cs",
+              "RelativeDocumentMoniker": "QL_TOUR_DU_LICH.DTO\\Tour.cs",
+              "ToolTip": "E:\\Program Files\\VS\\Source\\repos\\QL_TOUR_DU_LICH\\QL_TOUR_DU_LICH.DTO\\Tour.cs*",
+              "RelativeToolTip": "QL_TOUR_DU_LICH.DTO\\Tour.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:59:37.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\Program Files\\VS\\Source\\repos\\QL_TOUR_DU_LICH\\QL_TOUR_DU_LICH.PL\\Form1.cs",
+              "RelativeDocumentMoniker": "QL_TOUR_DU_LICH.PL\\Form1.cs",
+              "ToolTip": "E:\\Program Files\\VS\\Source\\repos\\QL_TOUR_DU_LICH\\QL_TOUR_DU_LICH.PL\\Form1.cs [Design]",
+              "RelativeToolTip": "QL_TOUR_DU_LICH.PL\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:56:52.87Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

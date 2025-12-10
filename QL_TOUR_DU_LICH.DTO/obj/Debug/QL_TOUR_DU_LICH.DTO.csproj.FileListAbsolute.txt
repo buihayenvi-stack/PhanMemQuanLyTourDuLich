@@ -1,0 +1,6 @@
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DTO\bin\Debug\QL_TOUR_DU_LICH.DTO.dll
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DTO\bin\Debug\QL_TOUR_DU_LICH.DTO.pdb
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DTO\obj\Debug\QL_TOUR_DU_LICH.DTO.csproj.AssemblyReference.cache
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DTO\obj\Debug\QL_TOUR_DU_LICH.DTO.csproj.CoreCompileInputs.cache
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DTO\obj\Debug\QL_TOUR_DU_LICH.DTO.dll
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DTO\obj\Debug\QL_TOUR_DU_LICH.DTO.pdb

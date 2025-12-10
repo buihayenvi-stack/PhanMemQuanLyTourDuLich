@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="QL_TOUR_DU_LICH.BLL/QL_TOUR_DU_LICH.BLL.csproj" />
+  <Project Path="QL_TOUR_DU_LICH.DAL/QL_TOUR_DU_LICH.DAL.csproj" />
+  <Project Path="QL_TOUR_DU_LICH.DTO/QL_TOUR_DU_LICH.DTO.csproj" />
+  <Project Path="QL_TOUR_DU_LICH.PL/QL_TOUR_DU_LICH.PL.csproj" />
+</Solution>

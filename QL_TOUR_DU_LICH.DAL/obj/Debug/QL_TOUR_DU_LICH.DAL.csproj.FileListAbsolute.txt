@@ -1,0 +1,9 @@
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DAL\bin\Debug\QL_TOUR_DU_LICH.DAL.dll
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DAL\bin\Debug\QL_TOUR_DU_LICH.DAL.pdb
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DAL\bin\Debug\QL_TOUR_DU_LICH.DTO.dll
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DAL\bin\Debug\QL_TOUR_DU_LICH.DTO.pdb
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DAL\obj\Debug\QL_TOUR_DU_LICH.DAL.csproj.AssemblyReference.cache
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DAL\obj\Debug\QL_TOUR_DU_LICH.DAL.csproj.CoreCompileInputs.cache
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DAL\obj\Debug\QL_TOUR_.95DB377F.Up2Date
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DAL\obj\Debug\QL_TOUR_DU_LICH.DAL.dll
+E:\Program Files\VS\Source\repos\QL_TOUR_DU_LICH\QL_TOUR_DU_LICH.DAL\obj\Debug\QL_TOUR_DU_LICH.DAL.pdb
